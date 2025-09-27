@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Master</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <div class="header">
+      <div class="brand">
+        <h1>Quiz Master</h1>
+        <p class="sub">Test your knowledge</p>
+      </div>
+      <div class="hud">
+        <div class="score">Score: <span id="hud-score">0</span></div>
+        <div class="qcount">Q <span id="hud-qnum">0</span>/<span id="hud-total">20</span></div>
+      </div>
+    </div>
+
+    <!-- Start Screen -->
+    <div id="start-card" class="card start-card">
+      <h2>Welcome!</h2>
+      <p>Ready to test your knowledge? 🎯</p>
+      <button id="start-btn" class="btn btn-primary">Start Quiz</button>
+    </div>
+
+    <!-- Quiz card -->
+    <div class="card quiz-card" hidden>
+      <div class="top-row">
+        <div class="progress"><div id="progress-bar" class="progress-bar"></div></div>
+        <div id="timer" class="timer"></div>
+      </div>
+
+      <h2 id="question-title" class="question">Question text here</h2>
+      <div id="options" class="options" role="list"></div>
+
+      <div class="controls">
+        <button id="next-btn" class="btn btn-primary" hidden>Next</button>
+        <button id="quit-btn" class="btn btn-ghost">Quit</button>
+      </div>
+    </div>
+
+    <!-- Result card -->
+    <div id="result" class="card result-card" hidden>
+      <h2>Quiz Complete!</h2>
+      <p class="big-score"><span id="final-score">0</span>/<span id="final-total">0</span></p>
+      <p class="percent" id="result-percent">0%</p>
+      <p class="quote" id="result-quote"></p>
+      <p>Best score: <span id="best-score">-</span></p>
+      <div class="result-actions">
+        <button id="play-again" class="btn btn-primary">Play Again</button>
+        <button id="share-btn" class="btn btn-ghost">Copy Share Text</button>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>Made with ❤️ | Press <kbd>Enter</kbd> to choose</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
